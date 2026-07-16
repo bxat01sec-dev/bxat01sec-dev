@@ -140,7 +140,7 @@
 
 <rect x="330" y="610" width="118" height="30" rx="6" fill="none" stroke="#7C3AED" stroke-width="1"/>
 <text x="389" y="629" text-anchor="middle" class="purple">UI Engineer</text>
-
+ 
 <rect x="458" y="610" width="224" height="30" rx="6" fill="none" stroke="#E01A6E" stroke-width="1"/>
 <text x="570" y="629" text-anchor="middle" class="pink">Open Source Contributor</text>
 </g>
