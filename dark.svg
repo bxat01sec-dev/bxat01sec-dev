@@ -9,7 +9,6 @@
 .pink{fill:#F72585;}
 .purple{fill:#A855F7;}
 </style>
-
 <defs>
   <clipPath id="cardClip">
     <rect x="0" y="0" width="900" height="660" rx="18"/>
